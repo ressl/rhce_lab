@@ -1,6 +1,10 @@
-# RHCE Lab
+# RHCSA and RHCE lab
 
-This lab is for learning for the Red Hat RHCSA (ex200) and Red Hat RHCE (ex300) exams.
+A 2018 Vagrant lab for the EX200 and EX300 exams with three VirtualBox guests.
+
+> **Archived.** This project is preserved for reference and is no longer maintained.
+
+The exam objectives and software versions have changed since 2018. The instructions below describe the original environment.
 
 ## Getting Started
 
@@ -19,7 +23,7 @@ For the lab you should install the following software:
 The first step is to clone the project and jump into:
 
 ```
-git clone git@github.com:safematix/rhce_lab.git
+git clone git@github.com:ressl/rhce_lab.git
 ```
 
 ## Starting the lab
@@ -31,7 +35,7 @@ cd rhce_lab
 vagrant up
 ```
 
-Jump into the vm's:
+Connect to the virtual machines individually.
 
 ```
 vagrant ssh server1
@@ -52,25 +56,4 @@ vagrant destroy --force
 * [Vagrant](https://www.vagrantup.com) - HashiCorp, Inc.
 * [VirtualBox](https://www.virtualbox.org) - Oracle
 
-## Contributing
-
-Please read [CONTRIBUTING](CONTRIBUTING.md) for details on our code of conduct, and the process for submitting pull requests to us.
-
-## Versioning
-
-We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/safematix/rhce_lab/tags). 
-
-## Authors
-
-* **Robert Ressl** - *Initial work* - [Robert Ressl](https://github.com/safematix)
-
-See also the list of [contributors](https://github.com/safematix/rhce_lab/contributors) who participated in this project.
-
-## License
-
-This project is licensed under the GNU Affero General Public License v3.0 License - see the [LICENSE](LICENSE) file for details
-
-## Acknowledgments
-
-## Thanks to…
-
+Created by [Robert Ressl](https://github.com/ressl). See the [project license](LICENSE).
